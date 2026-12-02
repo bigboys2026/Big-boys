@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BIGBOYS — Juruena MT</title>
+<meta name="description" content="BIGBOYS Juruena: tênis, roupas e bonés. Compre online e pague com Pix.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600&display=swap">
+<style>
+:root{--bg:#000;--card:#0e0e0e;--line:#262626;--tx:#f5f5f5;--mu:#8d8d8d;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Barlow,"Helvetica Neue",Arial,sans-serif}
+h2,h3,.bb{font-family:"Bebas Neue",Impact,"Arial Narrow",sans-serif;font-weight:400;letter-spacing:.04em;margin:0}
+button,input,select,textarea{font:inherit;color:inherit}a{color:inherit;text-decoration:none}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;align-items:center;gap:10px;padding:10px 14px;background:rgba(0,0,0,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header img{height:36px;display:block}
+header input{flex:1;min-width:0;margin:0;border-radius:99px;padding:10px 16px}
+input,select,textarea{background:#090909;border:1px solid #303030;border-radius:13px;padding:13px 15px;width:100%;margin:5px 0}
+button{cursor:pointer;border:1px solid #383838;background:#111;border-radius:999px;padding:12px 21px;font-weight:700;letter-spacing:.06em;font-size:12px;text-transform:uppercase;white-space:nowrap;transition:transform .18s}
+button:hover{border-color:#fff}
+button.w{background:#e32636;color:#fff;border-color:#e32636}button.w:hover{background:#bf1726}
+button.full{width:100%;margin:6px 0}button.d{color:#ff7777}
+header button{padding:9px 12px;font-size:12px}
+.chips{display:flex;gap:10px;overflow-x:auto;padding:16px 14px;scroll-snap-type:x proximity;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips button{border-radius:99px;scroll-snap-align:start;font-family:"Bebas Neue",Impact,sans-serif;font-size:18px;letter-spacing:.08em;font-weight:400;padding:8px 22px}
+.chips button.on{background:#fff;color:#000;border-color:#fff}
+.photo{position:relative;height:min(74vh,720px);background:linear-gradient(to bottom,rgba(0,0,0,.25),rgba(0,0,0,0) 30%,#000 97%),var(--home) center 18%/cover no-repeat;display:flex;align-items:flex-end;justify-content:center;padding-bottom:26px}
+.photo img{width:min(240px,55vw)}
+main{max-width:980px;margin:auto}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:25px 14px;padding:10px 14px 24px}
+.card{cursor:pointer;position:relative}
+.card .im{background:linear-gradient(145deg,#171717,#080808);overflow:hidden;aspect-ratio:4/5;border-radius:18px;box-shadow:0 12px 28px #0008}
+.card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.card:hover img{transform:scale(1.05)}
+.card b{display:block;font-weight:500;margin:10px 0 2px;font-size:15px}.card span{font-weight:300}
+.tag{position:absolute;z-index:1;margin:8px;background:#fff;color:#000;font-size:10px;letter-spacing:.14em;padding:4px 9px;text-transform:uppercase}
+.ti{padding:6px 14px;font-size:34px}
+footer{padding:36px 18px 28px;text-align:center;color:var(--mu);border-top:1px solid var(--line);font-size:12px;letter-spacing:.08em;margin-top:30px}
+footer a{color:#fff;margin:0 8px;text-decoration:underline}
+footer button{border:0;color:#333;font-size:10px;padding:10px;margin-top:12px}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.8);z-index:20;display:flex;align-items:flex-end;justify-content:center;padding-top:env(safe-area-inset-top,0px)}
+.box{position:relative;background:linear-gradient(155deg,#111,#080808);border:1px solid #292929;border-radius:25px 25px 0 0;width:100%;max-width:520px;max-height:94vh;overflow:auto;padding:30px 22px calc(26px + env(safe-area-inset-bottom,0px))}
+.box.wide{max-width:960px;height:92vh}
+@media(min-width:700px){.ov{align-items:center}.box{border-radius:25px}}
+.x{position:absolute;right:8px;top:8px;border:0;font-size:24px;padding:4px 12px}
+.pimg{width:100%;aspect-ratio:1;object-fit:cover;margin-bottom:14px}
+.sizes{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.sizes button.on{background:#fff;color:#000;border-color:#fff}
+.row{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.row img{width:54px;height:54px;object-fit:cover}.row .g{flex:1;min-width:140px}
+.tabs{display:flex;gap:6px;margin:12px 0;flex-wrap:wrap}.tabs button.on{background:#fff;color:#000;border-color:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}
+.kp div{border:1px solid var(--line);padding:14px}.kp b{display:block;font-size:30px;font-family:"Bebas Neue",Impact,sans-serif;font-weight:400}.kp small{color:var(--mu)}
+.chart{display:flex;gap:8px;align-items:flex-end;height:150px;border-bottom:1px solid var(--line);padding:10px 0 0}
+.chart div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;font-size:10px;color:var(--mu)}
+.chart i{display:block;width:100%;background:#fff;min-height:2px}
+.err{color:#ff7777;min-height:1em;margin:4px 0}.or{text-align:center;color:var(--mu);margin:8px 0}
+.sw{color:#fff;text-align:center;cursor:pointer;text-decoration:underline}
+.qr{background:#fff;padding:14px;width:fit-content;margin:12px auto}
+.code{font-size:11px;word-break:break-all;background:#080808;padding:10px;color:var(--mu)}
+label{font-size:12px;color:var(--mu);letter-spacing:.06em}
+.st{font-size:11px;padding:3px 9px;border:1px solid #555;letter-spacing:.1em;text-transform:uppercase}
+.st.a{background:#fff;color:#000}.st.n{color:#ff7777;border-color:#ff7777}
+.bar{background:#fff;color:#000;text-align:center;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;font-weight:600}
+:focus-visible{outline:2px solid #e32636;outline-offset:2px}.cart-button{position:relative;display:inline-flex;align-items:center;gap:7px}.cart-icon{font-size:18px}.cart-dot{position:absolute;right:3px;top:0;min-width:17px;height:17px;padding:0 4px;border-radius:99px;background:#ed1c2e;color:white;font-size:10px;display:flex;align-items:center;justify-content:center;border:2px solid #000}.field-grid{display:grid;grid-template-columns:1fr 1fr;gap:5px 10px}.field-grid .span2{grid-column:1/-1}.section-kicker{font-size:11px;color:#e32636;letter-spacing:.2em;text-transform:uppercase;margin:18px 0 5px}.auth-note{font-size:12px;color:#aaa;line-height:1.5}.primary-buy{background:#e32636!important;color:#fff!important;border-color:#e32636!important;border-radius:999px!important;padding:13px 25px!important}@media(max-width:390px){.field-grid{grid-template-columns:1fr}.field-grid .span2{grid-column:auto}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{header,.chips,main,footer,.x,button{display:none!important}.ov{position:static;background:#fff;color:#000}.box{border:0;background:#fff;color:#000;max-height:none}}
+details summary{cursor:pointer;font-weight:500}
+.hrt{position:absolute;right:6px;top:6px;z-index:2;border:0;background:rgba(0,0,0,.55);border-radius:99px;padding:4px 9px;font-size:16px;letter-spacing:0}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#fff;color:#000;padding:11px 20px;z-index:50;max-width:90vw}
+</style></head><body>
+<div id="app"></div>
+<script type="application/json" id="data">{"S":{"name":"BIGBOYS","logo":"/_blob/13b841be0604a642f228081e79eca698","home":"/_blob/bef7db3ed84ede2f66d4424264134783","whats":"5566981180106","insta":"bigboys_juruena2","address":"Juruena, Mato Grosso","pixType":"tel","pixKey":"66981124524","pixName":"BIGBOYS","pixCity":"JURUENA","cats":["Camisetas","Bermudas","Calças","Calçados","Moletons","Conjuntos","Bonés"]},"P":null}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script>
+// PRODUÇÃO: configure window.BB_FIREBASE_CONFIG e implemente endpoints /api/auth/*
+// no servidor. Esta página estática sozinha não consegue enviar e-mails OTP nem validar
+// contas com segurança. Nunca use localStorage como banco de dados de clientes.
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const brl=n=>Number(n||0).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const lg=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
+const ls=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+const cap=async n=>{try{return await window.claude?.use(n)}catch{return null}};
+const toast=m=>{const t=document.createElement('div');t.id='toast';t.textContent=m;document.body.append(t);setTimeout(()=>t.remove(),3400)};
+const ph=t=>'data:image/svg+xml;utf8,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a2a2a"/><stop offset="1" stop-color="#050505"/></linearGradient></defs><rect width="400" height="500" fill="url(#g)"/><text x="200" y="265" font-size="44" text-anchor="middle" fill="#fff" font-family="Impact,sans-serif" letter-spacing="4">${t}</text></svg>`);
+const H='ddfad8f386c32ac36c3d2b5f74f92f3ebb59d5410f019fa457a678aac0ae1f15';
+const DEF={tiktok:'',email:'',promoText:'',seoDesc:'BIGBOYS Juruena: tênis, camisetas, moletons, conjuntos e bonés das melhores marcas. Compre online e pague com Pix.',hist:'A BIGBOYS nasceu em Juruena (MT) para levar estilo e as melhores marcas do streetwear e do esporte a quem vive a cidade com atitude. Atendemos de perto, na loja, no Instagram e no WhatsApp.',mission:'Missão: vestir cada cliente com autenticidade, qualidade e bom atendimento.\nValores: respeito, transparência, qualidade e paixão por moda.',testi:'',faq:'Como faço para pagar?|O pagamento é feito por Pix. Ao finalizar, você recebe o QR Code e o código copia e cola.\nQuando meu pedido é confirmado?|Depois do pagamento, envie o comprovante pela DM ou WhatsApp. Conferimos e aprovamos o pedido.\nComo acompanho meu pedido?|Pelo histórico em Minha conta e pelo contato da loja no WhatsApp.\nComo funciona a troca?|Veja a política de trocas e devoluções no rodapé do site.',troca:'Você pode solicitar troca ou devolução em até 7 dias após o recebimento, com o produto sem uso, na embalagem original e com etiqueta. Fale conosco pelo WhatsApp ou Instagram informando o número do pedido.',priv:'Coletamos nome, e-mail e telefone apenas para processar pedidos e atender você. Não vendemos seus dados. Você pode pedir a exclusão deles a qualquer momento pelo nosso contato.',terms:'Os pedidos só são confirmados após a verificação do pagamento. Preços e estoque podem mudar sem aviso e as imagens são ilustrativas.',coupons:[{code:'BEMVINDO10',type:'%',val:10,on:false}],ptsPer:1,loyText:'Acumule pontos a cada compra. Fale com a loja para trocar seus pontos por descontos.',refPct:0,recurPct:0,recurN:3,lowStock:3,ship:'Retirada na loja (Juruena)|0|Pronto em até 1 dia útil\nJuruena e região|10|1 a 2 dias úteis\nOutras cidades de MT|30|3 a 6 dias úteis\nOutros estados|50|7 a 12 dias úteis',freeFrom:0,sizeG:'Meça o peito, a cintura e o pé e compare com a tabela. Em dúvida, chame no WhatsApp.\nCamisetas (largura x comprimento): P 50x68 cm · M 52x70 · G 54x72 · GG 56x74\nCalçados (comprimento do pé): 38 = 25 cm · 39 = 25,5 · 40 = 26 · 41 = 26,5 · 42 = 27 · 43 = 27,5',adminHash:''};
+const D=JSON.parse($('#data').textContent);let S={...DEF,...D.S};
+const seed=()=>{const R=['P','M','G','GG'],T=['38','39','40','41','42','43'],U=['Único'],G={Camisetas:'f',Bermudas:'f','Calças':'f','Calçados':'m',Moletons:'m',Conjuntos:'m','Bonés':'m'};
+const L=[['Camisetas',['Camiseta Nike Sportswear',129.9],['Camiseta Jordan Jumpman',139.9],['Camiseta Adidas Trefoil',119.9],['Camiseta Puma Essentials',99.9]],
+['Bermudas',['Bermuda Nike Dri-FIT',159.9],['Bermuda Adidas Adicolor',149.9],['Bermuda Puma Essentials',139.9]],
+['Calças',['Calça Adidas Firebird',289.9],['Calça Jogger Puma',229.9],['Calça Nike Tech Fleece',379.9]],
+['Calçados',['Tênis Nike Air Force 1 Low',499.9],['Tênis Nike Dunk Low Panda',549.9],['Tênis Air Jordan 1 Mid',699.9],['Tênis Adidas Samba OG',529.9],['Tênis Puma Suede Classic',399.9]],
+['Moletons',['Moletom Nike Club Fleece',329.9],['Moletom Jordan Brooklyn',399.9],['Moletom Puma Essentials',279.9]],
+['Conjuntos',['Conjunto Nike Tech Fleece',599.9],['Conjunto Adidas Tracksuit',449.9],['Conjunto Puma Jogger',399.9]],
+['Bonés',['Boné Nike Heritage86',119.9],['Boné Jordan Jumpman',129.9],['Boné Puma Cat Logo',89.9]]];
+let i=0;return L.flatMap(([cat,...l])=>l.map(([name,price])=>({id:'p'+(i++),name,cat,price,gen:G[cat],sizes:cat==='Calçados'?T:cat==='Bonés'?U:R,img:'',desc:'Produto de qualidade, com ótimo acabamento. Consulte a disponibilidade pelo WhatsApp ou Instagram.',stock:true})))};
+let P=D.P||seed(),cart=lg('cart',[]),me=lg('sess',null),cat='',q='',sel='',A=null,tab='an',ed=null,DB=null,unsub=null,REM={};
+const pimg=p=>p.img||ph(esc((p.cat||'').toUpperCase()));
+const cnt=()=>cart.reduce((a,c)=>a+c.qty,0);
+const total=()=>cart.reduce((a,c)=>a+c.qty*(P.find(p=>p.id===c.id)?.price||0),0);
+const dm=()=>'https://ig.me/m/'+encodeURIComponent(S.insta);
+const wa=t=>'https://wa.me/'+S.whats.replace(/\D/g,'')+(t?'?text='+encodeURIComponent(t):'');
+const waMsg=(nome,items)=>{const l=items.map(i=>i.qty>1?`${i.qty} ${i.name}`:`${i.gen==='f'?'uma':'um'} ${i.name}`);const t=l.length>1?l.slice(0,-1).join(', ')+' e '+l[l.length-1]:l[0];return `Olá! Me chamo ${nome}, comprei ${t}, e gostaria de receber todas as informações sobre meu pedido! Por favor.`};
+
+function render(){document.title=S.name+' — Juruena MT';document.querySelector('meta[name=description]').content=S.seoDesc;const v=$('#qs')?.value??q;
+$('#app').innerHTML=`${S.promoText?`<div class="bar">${esc(S.promoText)}</div>`:''}<header><img src="${esc(S.logo)}" alt="${esc(S.name)}"><input id="qs" aria-label="Buscar produtos" type="search" placeholder="Buscar produtos" value="${esc(v)}" oninput="q=this.value;view()"><button onclick="${me?'acct()':'authM()'}">${me?esc(me.name.split(' ')[0]):'Entrar'}</button><button class="cart-button" onclick="cartM()" aria-label="Abrir carrinho"><span class="cart-icon">🛒</span> Carrinho <span class="cart-dot" style="display:${cnt() ? "flex" : "none"}">${cnt()}</span></button></header>
+<div class="chips" id="chips"></div><main id="main"></main>
+<footer><div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px 4px">${[['about','Sobre'],['contact','Contato'],['faq','Dúvidas'],['troca','Trocas'],['priv','Privacidade'],['terms','Termos'],['loy','Fidelidade'],['news','Novidades']].map(([k,l])=>`<a href="#" onclick="info('${k}');return false">${l}</a>`).join('')}</div><br><a href="${esc(wa('Olá! Vim pelo site da BIGBOYS.'))}" target="_blank" rel="noopener">WhatsApp</a><a href="https://instagram.com/${esc(S.insta)}" target="_blank" rel="noopener">Instagram</a>${S.tiktok?`<a href="https://tiktok.com/@${esc(S.tiktok)}" target="_blank" rel="noopener">TikTok</a>`:''}<br><br>© ${new Date().getFullYear()} ${esc(S.name)} · ${esc(S.address)}<br><button onclick="gate()">Área restrita</button></footer><div id="modal"></div>`;view()}
+function view(){$('#chips').innerHTML=[...Object.entries(VC).filter(([n,k])=>P.some(p=>p[k])).map(e=>e[0]),...S.cats,...(favs().length?['Favoritos']:[])].map(c=>`<button class="${c===cat?'on':''}" onclick="cat=cat==='${esc(c)}'?'':'${esc(c)}';view()">${esc(c)}</button>`).join('');
+const m=$('#main');
+if(!cat&&!q.trim()){m.innerHTML=`<div class="photo" style="--home:url('${esc(S.home)}')"><img src="${esc(S.logo)}" alt=""></div>`;return}
+const l=P.filter(p=>inCat(p)&&p.name.toLowerCase().includes(q.trim().toLowerCase()));
+m.innerHTML=`<h2 class="ti">${esc(cat||'Resultados')}</h2><div class="grid">${l.length?l.map(p=>`<div class="card" onclick="prod('${p.id}')"><button class="hrt" aria-label="Favoritar" onclick="event.stopPropagation();fav('${p.id}')">${favs().includes(p.id)?'♥':'♡'}</button>${inSt(p)?(p.old>p.price?'<span class="tag">-${Math.round((1-p.price/p.old)*100)}%</span>':''):'<span class="tag">Esgotado</span>'}<div class="im"><img loading="lazy" src="${esc(pimg(p))}" alt=""></div><b>${esc(p.name)}</b><span>${p.old>p.price?`<s style="color:var(--mu)">${brl(p.old)}</s> `:''}${brl(p.price)}</span></div>`).join(''):'<p style="color:var(--mu);grid-column:1/-1">Nenhum produto encontrado.</p>'}</div>`}
+function modal(h,w){$('#modal').innerHTML=`<div class="ov" onclick="if(event.target===this)closeM()"><div class="box ${w?'wide':''}"><button class="x" onclick="closeM()">×</button>${h}</div></div>`}
+function closeM(){$('#modal').innerHTML='';if(unsub){unsub();unsub=null}}
+function prodOld(id){const p=P.find(x=>x.id===id);sel=p.sizes[0]||'';
+modal(`<img class="pimg" src="${esc(pimg(p))}" alt=""><small style="color:var(--mu);letter-spacing:.2em">${esc(p.cat.toUpperCase())}</small><h2 style="font-size:38px;margin:4px 0">${esc(p.name)}</h2><h3 style="font-size:30px;margin:4px 0">${brl(p.price)}</h3><p style="color:var(--mu);font-weight:300">${esc(p.desc)}</p><label>Tamanho</label><div class="sizes">${p.sizes.map(s=>`<button class="${s===sel?'on':''}" onclick="sel='${esc(s)}';[...this.parentNode.children].forEach(b=>b.classList.toggle('on',b===this))">${esc(s)}</button>`).join('')}</div>${inSt(p)?`<button class="w full" onclick="add('${p.id}')">Adicionar à carrinho</button>`:'<button class="full" disabled>Esgotado</button>'}<button class="full" onclick="shr('${p.id}')">Compartilhar</button>`)}
+function addOld(id){const c=cart.find(x=>x.id===id&&x.size===sel);c?c.qty++:cart.push({id,size:sel,qty:1});ls('cart',cart);closeM();render();toast('Adicionado à carrinho')}
+function cartM(){modal(`<h2 style="font-size:38px">Carrinho</h2>${cart.length?cart.map((c,i)=>{const p=P.find(x=>x.id===c.id);return p?`<div class="row"><img src="${esc(pimg(p))}" alt=""><div class="g"><b>${esc(p.name)}</b><br><small style="color:var(--mu)">Tam ${esc(c.size)}${c.color?' · '+esc(c.color):''} · ${brl(p.price)}</small></div><button onclick="qty(${i},-1)">−</button>${c.qty}<button onclick="qty(${i},1)">+</button></div>`:''}).join('')+`<div class="two" style="margin-top:12px"><input id="cpn" placeholder="Cupom de desconto" value="${esc(cp?.code||'')}"><button onclick="applyCp()">Aplicar</button></div>${disc()?`<p style="color:var(--mu)">Subtotal ${brl(total())} · Desconto −${brl(disc())}</p>`:''}<h3 style="font-size:32px;margin:12px 0">Total: ${brl(net())}</h3><button class="w full" onclick="checkout()">Finalizar com Pix</button>`:'<p style="color:var(--mu)">Sua carrinho está vazia.</p>'}`)}
+function qty(i,d){cart[i].qty+=d;if(cart[i].qty<1)cart.splice(i,1);ls('cart',cart);render();cartM()}
+function checkout(){if(!me)return authM('in','Entre ou crie sua conta para finalizar a compra.');customerFormM()}
+let checkoutData=lg('checkoutProfile',null),pixPending=null;
+function customerFormM(){const d=checkoutData||me.profile||{};modal(`<h2 style="font-size:38px">Dados para entrega</h2><p class="auth-note">Preencha os dados para identificarmos seu pedido e calcularmos a entrega.</p><div class="section-kicker">Identificação</div><div class="field-grid">
+<div><label>Nome</label><input id="cfirst" value="${esc(d.first||me.name.split(' ')[0]||'')}"></div><div><label>Sobrenome</label><input id="clast" value="${esc(d.last||me.name.split(' ').slice(1).join(' ')||'')}"></div>
+<div class="span2"><label>CPF</label><input id="ccpf" inputmode="numeric" maxlen
